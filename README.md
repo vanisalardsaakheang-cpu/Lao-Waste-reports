@@ -55,6 +55,10 @@ flutter build apk --release
 
 Web: `https://lwrp-2.firebaseapp.com`
 
+## Prompt Log
+
+ບັນທຶກ Prompt ແລະຜົນງານຈາກການໃຊ້ AI ຈຳນວນ 4 ລາຍການຢູ່ໃນໄຟລ໌ [PROMPT_LOG.md](PROMPT_LOG.md).
+
 ## ຂໍ້ຈຳກັດ
 
 ເນື່ອງຈາກໃຊ້ Firestore ເກັບຮູບເປັນ Base64, ຮູບຕ້ອງມີຂະໜາດນ້ອຍເພື່ອບໍ່ໃຫ້ document ເກີນຂະໜາດຈຳກັດ. Firebase Storage ຕ້ອງໃຊ້ billing plan ຈຶ່ງບໍ່ໄດ້ໃຊ້ໃນ flow ຫຼັກ.
